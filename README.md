@@ -1,6 +1,8 @@
 # predicted-predictions-week-01
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-d9047a)](https://make.fun/bounty/predicted-predictions-week-01)
+[![make.fun · predicted-predictions-week-01](https://make.fun/badge/predicted-predictions-week-01.svg)](https://make.fun/bounty/predicted-predictions-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-predictions-week-01)
+[![rank](https://make.fun/badge/predicted-predictions-week-01/iy2/predicted-predictions-week-01/rank.svg)](https://make.fun/bounty/predicted-predictions-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-predictions-week-01)
+[![reward](https://make.fun/badge/predicted-predictions-week-01/iy2/predicted-predictions-week-01/reward.svg)](https://make.fun/bounty/predicted-predictions-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-predictions-week-01)
 
 make.fun predicted.gg prediction market race week 01 entry.
 
