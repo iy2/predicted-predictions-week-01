@@ -1,5 +1,7 @@
 # predicted-predictions-week-01
 
+[![make.fun](https://img.shields.io/badge/make.fun-bounty-d9047a)](https://make.fun/bounty/predicted-predictions-week-01)
+
 make.fun predicted.gg prediction market race week 01 entry.
 
 ## Contents
